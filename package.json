@@ -1,0 +1,14 @@
+{
+  "name": "shippulse-audit-mcp",
+  "version": "1.0.0",
+  "description": "Free Remote MCP Server and zero-dependency CLI auditor for website speed, security headers, SEO, and llms.txt.",
+  "type": "module",
+  "bin": {
+    "shippulse-audit": "./bin/shippulse-audit.mjs"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://shippulse-audit.tzyong990808.workers.dev"
+}
