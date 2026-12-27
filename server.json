@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Darren-Ter/shippulse-audit",
+  "title": "ShipPulse Audit",
+  "description": "Audit website TTFB, security headers (HSTS/CSP/XFO), SEO, and llms.txt via Remote MCP.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/Darren-Ter/shippulse-audit-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://shippulse-audit.tzyong990808.workers.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://shippulse-audit.tzyong990808.workers.dev/mcp"
+    }
+  ]
+}
