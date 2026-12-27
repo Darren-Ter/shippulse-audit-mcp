@@ -1,5 +1,7 @@
 # ShipPulse Audit — Remote MCP Server & CLI
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-darren-ter-shippulse-audit-mcp-f93714a2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-darren-ter-shippulse-audit-mcp-f93714a2)
+
 Audit any public website's **edge speed (TTFB), security headers (`HSTS`, `CSP`, `XFO`, `Referrer-Policy`, `Permissions-Policy`), technical SEO, and AI-search readiness (`robots.txt`, `sitemap.xml`, `llms.txt`)** in 3 seconds — from your AI coding assistant, browser, or CI pipeline.
 
 - **Web Auditor (free, zero signup):** https://shippulse-audit.tzyong990808.workers.dev
